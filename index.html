@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Details Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form>
+      <div class="form-box">
+        <h2>General information</h2>
+        <select name="title" required>
+          <option value="" disabled selected>Select title</option>
+          <option value="mr">Mr.</option>
+          <option value="ms">Ms.</option>
+          <option value="mrs">Mrs.</option>
+          <option value="dr">Dr.</option>
+        </select>
+        <div class="row">
+          <input type="text" placeholder="First Name">
+          <input type="text" placeholder="Last Name">
+        </div>
+        <select name="position" required>
+          <option value="">Select position</option>
+          <option value="developer">Developer</option>
+          <option value="manager">Manager</option>
+          <option value="designer">Designer</option>
+        </select>
+        <input type="text" placeholder="Company">
+        <input type="text" placeholder="Business Arena">
+        <input type="text" placeholder="Employees">
+      </div>
+
+      <div class="form-box contact-box">
+        <h2>Contact Details</h2>
+        <div class="row">
+          <input type="text" placeholder="Street" required>
+          <input type="text" placeholder="Additional Information">
+        </div>
+        <input type="text" placeholder="City / Place" required>
+        <select name="country" required>
+          <option value="" disabled selected>Select Country</option>
+          <option value="us">United States</option>
+          <option value="np">Nepal</option>
+          <option value="de">Germany</option>
+        </select>
+        <div class="row">
+          <input type="text" placeholder="Zip Code" required>
+          <input type="text" placeholder="Phone" required>
+        </div>
+        <input type="email" placeholder="Your Email" required>
+        <div class="checkbox-row">
+          <input type="checkbox" id="terms" required>
+          <label for="terms">I accept the Terms and Conditions</label>
+        </div>
+        <button type="submit" class="register-badge">Register Now</button>
+      </div>
+    </form>
+</body>
+</html>
